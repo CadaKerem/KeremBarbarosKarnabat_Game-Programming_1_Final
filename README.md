@@ -22,7 +22,7 @@ Originally developed as a game programming project, it features custom physics, 
 2. Open the `.sln` solution file in **Visual Studio**.
 3. Restore NuGet packages, build, and run the project! (All necessary MonoGame Content assets are included).
 
-## 🧑‍💻 Developer & Contributions
+## 🤝 Developer & Contributions
 Developed by Kerem Barbaros Karnabat ([@cadakerem](https://github.com/cadakerem)).
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [Issues page](https://github.com/cadakerem/chase-runner/issues).
